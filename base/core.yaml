@@ -538,6 +538,8 @@ micro_wake_word:
   microphone: i2s_mics
   stop_after_detection: false
   models:
+    - model: https://microwakeword.com/api/models/6749/manifest.json
+      id: salut
     - model: https://github.com/esphome/micro-wake-word-models/raw/main/models/v2/alexa.json
       id: alexa
     - model: https://github.com/esphome/micro-wake-word-models/raw/main/models/v2/okay_nabu.json
